@@ -1,2 +1,2 @@
 # iOS-map-app
-iOS app with Switf UI, Swift data and Swift MapKit
+iOS app built with SwiftUI, MapKit, and SwiftData. More details coming soon.
